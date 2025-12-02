@@ -1,13 +1,16 @@
-// Ejercicio 12 - Factorial Iterativo
-// Descripción: Calcula factorial usando bucle for.
-// Archivo: ejercicio12.js
-// Autor: Andrés Camilo Guardia
-// Idioma: Español
+const giftUpdate = (e) => {
 
-function factorial(n) {
-  if (n < 0) return null;
-  let res = 1;
-  for (let i = 2; i <= n; i++) res *= i;
-  return res;
-}
-console.log("5! =", factorial(5));
+e.preventDefault();
+
+const index = datos.findIndex((item) => item.id === idGiftUpdate);
+
+datos[index].gift = document.querySelector("#gift-modal").value;
+datos[index].tipo = document.querySelector("#tipo-modal").value;
+datos[index].tiempo = document.querySelector("#tiempo-modal").value;
+datos[index].precio = document.querySelector("#precio-modal").value;
+datos[index].imagen = document.querySelector("#imagen-modal").value;
+
+cargarTabla();
+
+myModal.hide();
+};

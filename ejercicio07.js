@@ -1,8 +1,14 @@
-// Ejercicio 07 - Par o Impar
-// Descripción: Determina si un número es par o impar.
-// Archivo: ejercicio07.js
-// Autor: Andrés Camilo Guardia
-// Idioma: Español
+window.BorrarGift = (id) => {
 
-const n = 37;
-console.log(n % 2 === 0 ? `${n} es par` : `${n} es impar`);
+const index = datos.findIndex((item) => item.id === id);
+
+const validar = confirm(
+`¿Está seguro que quiere eliminar la gift Card ${datos[index].gift}?`
+);
+
+if (validar) {
+
+datos.splice(index, 1);
+cargarTabla();
+}
+};

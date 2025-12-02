@@ -1,9 +1,12 @@
-// Ejercicio 03 - Promedio de Tres Notas
-// Descripción: Calcula el promedio de tres calificaciones.
-// Archivo: ejercicio03.js
-// Autor: Andrés Camilo Guardia
-// Idioma: Español
+export class Gift {
 
-const n1 = 4.5, n2 = 3.8, n3 = 4.0;
-const promedio = (n1 + n2 + n3) / 3;
-console.log("Promedio:", promedio.toFixed(2));
+constructor(id, gift, tipo, tiempo, precio, imagen) {
+
+this.id = id;
+this.gift = gift;
+this.tipo = tipo;
+this.tiempo = tiempo;
+this.precio = precio;
+this.imagen = imagen;
+}
+}

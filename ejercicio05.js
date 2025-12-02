@@ -1,9 +1,11 @@
-// Ejercicio 05 - Convertir Celsius a Fahrenheit
-// Descripción: Convierte una temperatura dada.
-// Archivo: ejercicio05.js
-// Autor: Andrés Camilo Guardia
-// Idioma: Español
+import { Gift } from "./clases.js";
 
-const c = 22;
-const f = c * 9/5 + 32;
-console.log(`${c}°C = ${f.toFixed(1)}°F`);
+import datos from "./Data/Data.json" assert { type: "json" };
+
+let idGiftUpdate = null;
+
+const cuerpoTabla = document.querySelector("#cuerpo-tabla");
+
+const myModal = new bootstrap.Modal(
+document.getElementById("modal-gift")
+);

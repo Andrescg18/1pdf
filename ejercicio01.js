@@ -1,7 +1,14 @@
-// Ejercicio 01 - Hola Mundo Personalizado
-// Descripción: Imprime un saludo personalizado en consola.
-// Archivo: ejercicio01.js
-// Autor: Andrés Camilo Guardia
-// Idioma: Español
-
-console.log("¡Hola, Andrés Camilo! Bienvenido a JavaScript.");
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport"
+content="width=device-width, initial-scale=1.0">
+<title>CRUD Javascript</title>
+<!-- Bootstrap CSS -->
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+rel="stylesheet">
+<!-- Font Awesome para iconos -->
+<script src="https://kit.fontawesome.com/b5a5b5463f.js"
+crossorigin="anonymous"></script>
+</head>

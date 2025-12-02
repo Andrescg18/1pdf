@@ -1,9 +1,23 @@
-// Ejercicio 13 - Buscar en Array
-// Descripción: Busca un valor en un array y devuelve su índice o -1.
-// Archivo: ejercicio13.js
-// Autor: Andrés Camilo Guardia
-// Idioma: Español
 
-const arr = ["maíz", "arroz", "trigo", "soja"];
-const objetivo = "trigo";
-console.log(arr.indexOf(objetivo));
+fetch('http://miservidor.com/api/gifts')
+.then(response => response.json())
+.then(datos => {
+
+renderizarTabla(datos);
+})
+.catch(error => {
+console.error('Error:', error);
+});
+
+fetch('http://miservidor.com/api/gifts', {
+method: 'POST',
+headers: {
+'Content-Type': 'application/json'
+},
+body: JSON.stringify(nuevoGift)
+})
+.then(response => response.json())
+.then(data => {
+console.log('Gift creado:', data);
+cargarTabla();
+});

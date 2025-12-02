@@ -1,10 +1,12 @@
-// Ejercicio 11 - Función Saludar
-// Descripción: Función que saluda a un nombre recibido como parámetro.
-// Archivo: ejercicio11.js
-// Autor: Andrés Camilo Guardia
-// Idioma: Español
+window.MostrarModal = (id) => {
+idGiftUpdate = id;
+const index = datos.findIndex((item) => item.id === id);
 
-function saludar(nombre) {
-  return `¡Hola, ${nombre}!`;
-}
-console.log(saludar("María"));
+document.querySelector("#gift-modal").value = datos[index].gift;
+document.querySelector("#tipo-modal").value = datos[index].tipo;
+document.querySelector("#tiempo-modal").value = datos[index].tiempo;
+document.querySelector("#precio-modal").value = datos[index].precio;
+document.querySelector("#imagen-modal").value = datos[index].imagen;
+
+myModal.show();
+};

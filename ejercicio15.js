@@ -1,10 +1,9 @@
-// Ejercicio 15 - Mapear Precios con IVA
-// Descripción: Aplica IVA a precios usando map.
-// Archivo: ejercicio15.js
-// Autor: Andrés Camilo Guardia
-// Idioma: Español
+const agregarGift = (e) => {
+e.preventDefault();
+const precio = document.querySelector("#precio").value;
+if (precio <= 0) {
+alert('El precio debe ser mayor a 0');
+return;
+}
 
-const precios = [100, 250, 399];
-const iva = 0.19;
-const conIVA = precios.map(p => +(p * (1 + iva)).toFixed(2));
-console.log(conIVA);
+};

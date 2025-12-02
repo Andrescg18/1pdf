@@ -1,10 +1,18 @@
-// Ejercicio 08 - Tabla de Multiplicar
-// Descripción: Muestra la tabla de multiplicar de un número.
-// Archivo: ejercicio08.js
-// Autor: Andrés Camilo Guardia
-// Idioma: Español
+const agregarGift = (e) => {
 
-const num = 7;
-for (let i = 1; i <= 10; i++) {
-  console.log(`${num} x ${i} = ${num * i}`);
-}
+e.preventDefault();
+
+const id = datos.at(-1).id + 1;
+
+const gift = document.querySelector("#gift").value;
+const tipo = document.querySelector("#tipo").value;
+const tiempo = document.querySelector("#tiempo").value;
+const precio = document.querySelector("#precio").value;
+const imagen = document.querySelector("#imagen").value;
+
+datos.push(new Gift(id, gift, tipo, tiempo, precio, imagen));
+
+formAgregar.reset();
+
+cargarTabla();
+};

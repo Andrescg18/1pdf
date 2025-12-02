@@ -1,9 +1,14 @@
-// Ejercicio 02 - Suma de Dos Números
-// Descripción: Suma dos números y muestra el resultado.
-// Archivo: ejercicio02.js
-// Autor: Andrés Camilo Guardia
-// Idioma: Español
+<body>
+<div class="container">
+<!-- Aquí va el contenido:
+formularios y tabla -->
+</div>
 
-const a = 12;
-const b = 30;
-console.log(`Suma: ${a} + ${b} = ${a + b}`);
+<!-- Bootstrap JavaScript -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js">
+</script>
+<!-- Nuestro JavaScript principal -->
+<script src="./js/app.js" type="module">
+</script>
+</body>
+</html>

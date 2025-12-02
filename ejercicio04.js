@@ -1,9 +1,12 @@
-// Ejercicio 04 - Área de un Círculo
-// Descripción: Calcula el área usando el radio.
-// Archivo: ejercicio04.js
-// Autor: Andrés Camilo Guardia
-// Idioma: Español
+import { Gift } from './clases.js';
+    
+const miGift = new Gift(
+1,
+"Spotify Premium",
+"Suscripción",
+"Un mes",
+150,
+"url-imagen"
+);
 
-const radio = 5;
-const area = Math.PI * Math.pow(radio, 2);
-console.log(`Área de círculo (r=${radio}):`, area.toFixed(3));
+console.log(miGift.gift);

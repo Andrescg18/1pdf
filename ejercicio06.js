@@ -1,10 +1,31 @@
-// Ejercicio 06 - Comparador de Números
-// Descripción: Compara dos números y muestra el mayor.
-// Archivo: ejercicio06.js
-// Autor: Andrés Camilo Guardia
-// Idioma: Español
+cuerpoTabla.innerHTML = "";
 
-const x = 17, y = 42;
-if (x > y) console.log(`${x} es mayor que ${y}`);
-else if (x < y) console.log(`${y} es mayor que ${x}`);
-else console.log("Son iguales");
+datos.map((item) => {
+
+const fila = document.createElement("tr");
+
+const celdas = `
+<td>${item.gift}</td>
+<td>${item.tipo}</td>
+<td>${item.tiempo}</td>
+<td>$${item.precio}</td>
+<td>
+<div class="d-flex gap-2">
+<button class="btn btn-outline-warning"
+onclick="window.MostrarModal(${item.id})">
+<i class="fas fa-pencil-alt"></i>
+</button>
+<button class="btn btn-outline-danger"
+onclick="window.BorrarGift(${item.id})">
+<i class="fas fa-times"></i>
+</button>
+</div>
+</td>
+`;
+
+fila.innerHTML = celdas;
+cuerpoTabla.appendChild(fila);
+});
+};
+// Ejecutar al cargar la página
+cargarTabla();
