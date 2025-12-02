@@ -6,60 +6,49 @@ const tablaBody = document.getElementById("tablaBody");
 const agregarBtn = document.getElementById("agregarBtn");
 
 
-let productos = JSON.parse(localStorage.getItem("productos")) || [];
+async function cargarProductos() {
+    const res = await fetch("/api/productos");
+    const data = await res.json();
+
+    data.forEach(item => agregarFila(item));
+}
 
 
-cargarProductosGuardados();
-
-agregarBtn.addEventListener("click", (e) => {
+agregarBtn.addEventListener("click", async (e) => {
     e.preventDefault();
 
-    const prod = producto.value.trim();
-    const ti = tipo.value.trim();
-    const tiem = tiempo.value.trim();
-    const pre = precio.value.trim();
-
-    if (!prod || !ti || !tiem || !pre) {
-        alert("Completa todos los campos");
-        return;
-    }
-
-    const nuevoProducto = {
-        producto: prod,
-        tipo: ti,
-        tiempo: tiem,
-        precio: pre
+    const nuevo = {
+        producto: producto.value,
+        tipo: tipo.value,
+        tiempo: tiempo.value,
+        precio: precio.value
     };
 
-   
-    productos.push(nuevoProducto);
+    await fetch("/api/productos", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify(nuevo)
+    });
 
-    localStorage.setItem("productos", JSON.stringify(productos));
+    agregarFila(nuevo);
 
-   
-    agregarFila(nuevoProducto);
-
- 
     producto.value = "";
     tipo.value = "";
     tiempo.value = "";
     precio.value = "";
 });
 
+
 function agregarFila(item) {
     const fila = document.createElement("tr");
-
     fila.innerHTML = `
         <td>${item.producto}</td>
         <td>${item.tipo}</td>
         <td>${item.tiempo}</td>
         <td>$${item.precio}</td>
     `;
-
     tablaBody.appendChild(fila);
 }
 
 
-function cargarProductosGuardados() {
-    productos.forEach(item => agregarFila(item));
-}
+cargarProductos();
